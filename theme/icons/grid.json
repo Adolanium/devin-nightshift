@@ -1,0 +1,100 @@
+{
+  "iconDefinitions": {
+    "file": {
+      "iconPath": "./file.svg"
+    },
+    "code": {
+      "iconPath": "./code.svg"
+    },
+    "script": {
+      "iconPath": "./script.svg"
+    },
+    "data": {
+      "iconPath": "./data.svg"
+    },
+    "doc": {
+      "iconPath": "./doc.svg"
+    },
+    "test": {
+      "iconPath": "./test.svg"
+    },
+    "art": {
+      "iconPath": "./art.svg"
+    },
+    "bot": {
+      "iconPath": "./bot.svg"
+    },
+    "folder": {
+      "iconPath": "./folder.svg"
+    },
+    "open": {
+      "iconPath": "./open.svg"
+    }
+  },
+  "file": "file",
+  "folder": "folder",
+  "folderExpanded": "open",
+  "rootFolder": "folder",
+  "rootFolderExpanded": "open",
+  "fileExtensions": {
+    "ts": "code",
+    "tsx": "code",
+    "js": "code",
+    "jsx": "code",
+    "mts": "code",
+    "mjs": "code",
+    "cjs": "code",
+    "vue": "code",
+    "svelte": "code",
+    "c": "code",
+    "h": "code",
+    "cpp": "code",
+    "cs": "code",
+    "py": "script",
+    "rb": "script",
+    "rs": "script",
+    "go": "script",
+    "sh": "script",
+    "zsh": "script",
+    "lua": "script",
+    "swift": "script",
+    "java": "script",
+    "kt": "script",
+    "json": "data",
+    "jsonc": "data",
+    "toml": "data",
+    "xml": "data",
+    "yaml": "data",
+    "yml": "data",
+    "csv": "data",
+    "sql": "data",
+    "env": "data",
+    "md": "doc",
+    "mdx": "doc",
+    "rst": "doc",
+    "txt": "doc",
+    "test.ts": "test",
+    "test.js": "test",
+    "spec.ts": "test",
+    "spec.tsx": "test",
+    "test.tsx": "test",
+    "spec.js": "test",
+    "png": "art",
+    "svg": "art",
+    "webp": "art",
+    "jpeg": "art",
+    "jpg": "art",
+    "gif": "art",
+    "ico": "art",
+    "css": "art",
+    "scss": "art",
+    "html": "art"
+  },
+  "fileNames": {
+    "agents.md": "bot",
+    "devin.md": "bot",
+    ".devin": "bot",
+    "bot.json": "bot",
+    "devin.json": "bot"
+  }
+}

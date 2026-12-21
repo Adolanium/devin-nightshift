@@ -1,0 +1,41 @@
+{
+  "publisher": "nightshift-lab",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "private": true,
+  "name": "nightshift-dither",
+  "displayName": "Nightshift • Dither",
+  "description": "A nocturnal color theme and optional pixel file icons for Devin (Next).",
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "Nightshift Dither",
+        "label": "Nightshift Dither",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nightshift.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "nightshift-grid",
+        "label": "Nightshift Grid",
+        "path": "./icons/grid.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Adolanium/devin-nightshift.git"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "files": [
+    "themes",
+    "icons",
+    "LICENSE"
+  ]
+}

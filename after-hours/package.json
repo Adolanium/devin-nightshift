@@ -1,0 +1,33 @@
+{
+  "publisher": "nightshift-lab",
+  "name": "nightshift-after-hours",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "private": true,
+  "displayName": "Nightshift • After Hours",
+  "description": "A charcoal and phosphor palette for Devin (Next) with neutral context menus.",
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "Nightshift After Hours",
+        "label": "Nightshift After Hours",
+        "uiTheme": "vs-dark",
+        "path": "./themes/after-hours.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Adolanium/devin-nightshift.git"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "files": [
+    "themes",
+    "LICENSE"
+  ]
+}
